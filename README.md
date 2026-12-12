@@ -137,6 +137,7 @@ MIT. See [LICENSE](LICENSE). Copyright (c) 2026 Vivaminima.
 ## More from Vivaminima
 
 - **Skill Install Gate Pro ($19)**, the paid edition of this tool, one-time payment on Gumroad: https://vivastory4.gumroad.com/l/skill-install-gate-pro
+- **Pro - Everything ($49)**: all 16 Pro tools in one bundle, one payment: https://vivastory4.gumroad.com/l/pro-everything?utm_source=github-readme&utm_campaign=bundle
 
   <a href="https://vivastory4.gumroad.com/l/skill-install-gate-pro"><img src="https://raw.githubusercontent.com/vivaminima/vivaminima/main/img/skill-install-gate.png" width="480" alt="Skill Install Gate Pro"></a>
 
